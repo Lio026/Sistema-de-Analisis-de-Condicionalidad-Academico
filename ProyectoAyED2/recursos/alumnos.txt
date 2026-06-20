@@ -1,0 +1,20 @@
+1;Juan Perez;457774312
+2;Edgar Ruiz;45788932
+3;micaela rios;123456
+4;josue john;211278
+5;maxi;123123
+6;lionel guantay;123456789
+7;edgar lopez;12345111
+8;Ariel Ortega;46799380
+9;Ariel Ortega;46799380
+10;Ariel Ortega;46799380
+11;Ariel Ortega;46799380
+12;Ariel Ortega;46799380
+13;Ariel Ortega;46799380
+14;Ariel Ortega;46799380
+15;Ariel Ortega;46799380
+16;Ariel Ortega;46799380
+17;Ariel Ortega;46799380
+18;Ariel Ortega;46799380
+19;Ariel Ortega;46799380
+20;Ariel Ortega;46799380
